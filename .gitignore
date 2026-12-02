@@ -1,0 +1,7 @@
+*.exe
+*.zip
+*.msi
+*.key
+*.pem
+*.toml
+*.env

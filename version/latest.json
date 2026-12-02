@@ -1,0 +1,26 @@
+{
+  "app": "Mechup",
+  "channel": "beta",
+  "version": "0.2.14",
+  "published": "2026-11-20",
+  "platform": "windows-x86_64",
+  "price": "free during Beta",
+  "downloads": [
+    {
+      "name": "mechup-0.2.14-win64-setup.exe",
+      "type": "installer",
+      "size": 12198510,
+      "sha256": "942b2e1a9af04d157009840420be1c92f7fd114a5574c773d04af7367fb608c5",
+      "url": "https://mechup.org/download/mechup-0.2.14-win64-setup.exe"
+    },
+    {
+      "name": "mechup-0.2.14-win64.zip",
+      "type": "zip",
+      "size": 11686548,
+      "sha256": "948f96c30ce6d15fec6845188e5137d7d2dc7f257290dc3027edd6d8bd22b5da",
+      "url": "https://mechup.org/download/mechup-0.2.14-win64.zip"
+    }
+  ],
+  "website": "https://mechup.org",
+  "release_notes": "RELEASE-NOTES/RELEASE-NOTES-0.2.14.txt"
+}
