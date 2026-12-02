@@ -1,0 +1,11 @@
+{
+  "_note": "Số liệu tổng hợp, không chứa IP/máy/email. Chưa có số liệu thật: giá trị null nghĩa là 'chưa có'. / Aggregate only. null = not yet available.",
+  "updated": null,
+  "source": "chưa có / not yet provided",
+  "total_downloads": null,
+  "by_version": {
+    "0.2.14": { "installer": null, "zip": null },
+    "0.2.13": { "installer": null, "zip": null }
+  },
+  "by_month": {}
+}
