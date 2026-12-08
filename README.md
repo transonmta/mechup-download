@@ -7,15 +7,15 @@
 
 ![Mechup](screenshots/a01-tong-quan.jpg)
 
-> Đây là kho **phân phối** (link tải, thông tin phiên bản, hướng dẫn, ảnh, thống kê). **Mã nguồn không nằm ở đây** và không có tệp cài đặt trong kho này; tệp cài tải từ mechup.org.
-> This is a **distribution** repository (download links, version info, guides, screenshots, statistics). **The source code is not here**, and no installer files are stored in this repo; installers are downloaded from mechup.org.
+> Đây là kho **phân phối** (link tải, thông tin phiên bản, hướng dẫn, ảnh, thống kê). **Mã nguồn không nằm ở đây** Tệp cài tải ở [GitHub Releases](https://github.com/transonmta/mechup-download/releases) hoặc mechup.org.
+> This is a **distribution** repository (download links, version info, guides, screenshots, statistics). **The source code is not here**, Installers are available from [GitHub Releases](https://github.com/transonmta/mechup-download/releases) or mechup.org.
 
 ## Phiên bản hiện tại / Current version: 0.2.14 (Beta, 2026-11-20)
 
 | Tệp / File | Kích thước / Size | SHA-256 | Tải / Download |
 |---|---|---|---|
-| Bản cài / Installer `mechup-0.2.14-win64-setup.exe` | 12,198,510 B | `942b2e1a9af04d157009840420be1c92f7fd114a5574c773d04af7367fb608c5` | [mechup.org/download/…setup.exe](https://mechup.org/download/mechup-0.2.14-win64-setup.exe) |
-| Bản nén / Zip `mechup-0.2.14-win64.zip` | 11,686,548 B | `948f96c30ce6d15fec6845188e5137d7d2dc7f257290dc3027edd6d8bd22b5da` | [mechup.org/download/…win64.zip](https://mechup.org/download/mechup-0.2.14-win64.zip) |
+| Bản cài / Installer `mechup-0.2.14-win64-setup.exe` | 12,198,510 B | `942b2e1a9af04d157009840420be1c92f7fd114a5574c773d04af7367fb608c5` | [GitHub](https://github.com/transonmta/mechup-download/releases/download/v0.2.14/mechup-0.2.14-win64-setup.exe) · [mechup.org](https://mechup.org/download/mechup-0.2.14-win64-setup.exe) |
+| Bản nén / Zip `mechup-0.2.14-win64.zip` | 11,686,548 B | `948f96c30ce6d15fec6845188e5137d7d2dc7f257290dc3027edd6d8bd22b5da` | [GitHub](https://github.com/transonmta/mechup-download/releases/download/v0.2.14/mechup-0.2.14-win64.zip) · [mechup.org](https://mechup.org/download/mechup-0.2.14-win64.zip) |
 
 Thông tin phiên bản dạng máy đọc: [`version/latest.json`](version/latest.json). Ghi chú phát hành: [`RELEASE-NOTES/`](RELEASE-NOTES/).
 
