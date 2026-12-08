@@ -7,8 +7,8 @@
 
 ![Mechup](screenshots/a01-tong-quan.jpg)
 
-> Đây là kho **phân phối** (link tải, thông tin phiên bản, hướng dẫn, ảnh, thống kê). **Mã nguồn không nằm ở đây** Tệp cài tải ở [GitHub Releases](https://github.com/transonmta/mechup-download/releases) hoặc mechup.org.
-> This is a **distribution** repository (download links, version info, guides, screenshots, statistics). **The source code is not here**, Installers are available from [GitHub Releases](https://github.com/transonmta/mechup-download/releases) or mechup.org.
+> Đây là kho **phân phối** (link tải, thông tin phiên bản, hướng dẫn, ảnh, thống kê). **Mã nguồn không nằm ở đây.** Tệp cài tải ở [GitHub Releases](https://github.com/transonmta/mechup-download/releases) hoặc mechup.org.
+> This is a **distribution** repository (download links, version info, guides, screenshots, statistics). **The source code is not here.** Installers are available from [GitHub Releases](https://github.com/transonmta/mechup-download/releases) or mechup.org.
 
 ## Phiên bản hiện tại / Current version: 0.2.14 (Beta, 2026-11-20)
 
